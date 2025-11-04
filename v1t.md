@@ -1,6 +1,6 @@
 # v1tCTF writeups
 
-![alt text](C:\Users\12p20\Downloads\result.png)
+![alt text](./images/result.png)
 
 ## Index / Table of contents
 
@@ -79,24 +79,29 @@
 # Osint
 
   ## Amongus
+  ![alt text](./images/amongus.png)
    - searched the image with google lens and found out it was ho chi minh city University of Information Technology so the flag was v1t{UIT}
 
  ### Flag:
     v1t{UIT}
  
   ## Duck Company
+  ![alt text](./images/duck_company.png)
   - Reverse search the image , leads to the website selling the product and website name is the flag.
   ### Flag:
     v1t{dcuk_com}
 
   ## 16th Duck
+  ![alt text](./images/place.png)  ![alt text](./images/belonging.png)
   - searched the medals on google lens and found a website selling the same medals found out they were from russian fsb unit.
-  - searched for russian fsb units found a pdf giving all russian fsb bases and their coordinates and found the flag
+  - searched for russian fsb units found a pdf giving all russian fsb bases and their coordinates checked the satelite image of the unit given and found the exact one.
+  - the coordinates of the image was the flag
 
   ### Flag:
      v1t{55.592169,37.689097}
 
   ## Dusk Till Duck 
+  ![alt text](./images/dusk_till_duck.jpg)
   - used google lens and found the exact image on istock
   - the image was taken on thames river thought it was UK but later found out the mentioned river is in Canada
   - traced the thames river in Canada on google maps and tried all the parks on its banks and found the flag , the park was Ivey park.
@@ -187,13 +192,6 @@
   ### Flag:
     v1t{DUCK_S0S_S0S}
 
-
-  ## Talking Duck
-  - There was an audio file in the question, listening to that it sounded like morse code.
-  - used a morse code decoder to find the flag
-  ### Flag:
-    v1t{DUCK_S0S_S0S}
-
   ## Emoji Thief
   - there was an emoji in the question used an emoji to text decoder online to find the flag
   ### Flag:
@@ -210,9 +208,11 @@
 
 
   ## Blank
-  - 
+  - there was a file named blank.png, the image was completely white
+  - the flag was hidden in the image so tried using a steganography software online
+  - found the flag by browsing bit planes
   ### Flag:
-    v
+    v1t{wh1t3_3y3s}
 
 
   ## Specimen 512
