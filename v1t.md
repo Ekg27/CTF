@@ -204,7 +204,7 @@
   - then tried reversing the whole image but still didn't get the flag
   - At last tried reversing all the bits of the file too which worked and found the flag
   ### Flag:
-    v
+    v1t{r3v_1mg_4ge}
 
 
   ## Blank
@@ -225,7 +225,11 @@
 
 
   ## Polyglot
-  - 
+  - The clue given that the file was only openable on Windows and the fact that we had to watch the duck indicated that it might mean that the image was also something else. The image itself was empty and had nothing, but upon opening it in vlc media player, it revealed a video.
+  - After thinking to extract the frames from the video, I discovered a method to take the RIFF header of the video, and finding its offset to extract singular frames as pngs. Then i found that in one of the images, a password was given. This wasn't the flag.
+  - Thinking about zip files and their requirement for a password, I had to find a PK header offset at a position in the file, and it gave back a zip file. 
+  - Opening this with the password gave an image which still didn't reveal the flag, and being stumped i referred to online sources
+  - Realized I had to use steghide for the jpeg inisde the zip using the password which finally output a txt file with the flag
   ### Flag:
-    v
+    v1t{duck_l0v3_w4tch1ng_p2r3}
 
